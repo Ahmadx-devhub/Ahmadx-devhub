@@ -1,8 +1,7 @@
 # Muhammad Ahmad
 
 **AI & backend development** · [LinkedIn](https://www.linkedin.com/in/ahmadx-devhub/) · [All repositories](https://github.com/Ahmadx-devhub?tab=repositories)
-
-I study computer science at COMSATS University, Sahiwal Campus. I build AI tools that let people check the results for themselves.
+ I build AI tools that let people check the results for themselves.
 
 When a résumé says “improved response times,” a writing assistant shouldn’t turn that into “cut latency by 40%” on its own. In **Huntwise**, the reviewer compares each rewritten bullet with its source and flags new numbers and unsupported skills.
 
