@@ -33,6 +33,8 @@ I use **ChromaDB, Pinecone and pgvector** for retrieval and **SQLAlchemy** for r
 ## GitHub stats
 
 <p align="center">
-  <a href="https://github.com/Ahmadx-devhub?tab=repositories&amp;type=public"><img src="./repositories.svg" width="413" alt="38 public repositories on 28 December 2026. Primary languages include Python (14), JavaScript (12), TypeScript (3), Java (2) and HTML (2). Five have no primary language."></a>
-  <a href="https://github.com/Ahmadx-devhub#js-contribution-activity-description"><img src="./contributions.svg" width="413" alt="100 contributions from January 1 through December 27, 2026. Monthly totals from January to December were 5, 18, 13, 0, 7, 1, 2, 3, 12, 0, 13 and 26."></a>
+  <a href="https://github.com/Ahmadx-devhub?tab=repositories&amp;type=public"><img src="./repositories.svg" width="413" alt="Public GitHub repositories by primary language"></a>
+  <a href="https://github.com/Ahmadx-devhub#js-contribution-activity-description"><img src="./contributions.svg" width="413" alt="Monthly GitHub contributions for the last 12 months, including the current month"></a>
 </p>
+
+<p align="center"><sub><a href="https://github.com/Ahmadx-devhub/Ahmadx-devhub/actions/workflows/profile-stats.yml">Daily updates via GitHub Actions</a></sub></p>
